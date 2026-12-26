@@ -1,0 +1,12 @@
+# Never commit real financial data
+*.db
+*.db-journal
+*.partial
+*.csv
+backups/
+
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
